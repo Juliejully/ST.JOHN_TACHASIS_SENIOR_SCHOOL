@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="St. John Tachasis Senior School, Songhor, Nandi County, Kenya. A centre of excellence committed to quality education, discipline and holistic learner development. Hard Work for Excellence.">
+<meta name="keywords" content="St. John Tachasis, Senior School, Songhor, Nandi County, Kenya, secondary school, education">
+<meta name="author" content="St. John Tachasis Senior School">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="St. John Tachasis Senior School">
+<meta property="og:description" content="Shaping Futures. Building Excellence. Hard Work for Excellence.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_KE">
+<title>St. John Tachasis Senior School | Tinderet, Nandi County</title>
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #092747;
+    --dark: #061a30;
+    --blue: #124477;
+    --gold: #d9a52b;
+    --gold-light: #f4c95d;
+    --white: #ffffff;
+    --light: #f5f7fa;
+    --text: #2c3a4f;
+    --muted: #6b7a90;
+    --border: #e2e8f0;
+    --shadow: 0 12px 40px rgba(9, 39, 71, 0.09);
+    --shadow-sm: 0 4px 16px rgba(9, 39, 71, 0.06);
+    --radius: 10px;
+    --transition: 0.25s ease;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    line-height: 1.65;
+    background: var(--white);
+    -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; border: none; background: none; }
+.container { width: min(1140px, 92%); margin-inline: auto; }
+.skip-link {
+    position: absolute; top: -100px; left: 16px;
+    background: var(--gold); color: var(--dark);
+    padding: 10px 16px; border-radius: 6px; font-weight: 700; z-index: 9999;
+}
+.skip-link:focus { top: 16px; }
+.visually-hidden {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+
+.topbar {
+    background: var(--dark); color: #c8d6e5;
+    font-size: 0.8125rem; padding: 10px 0;
+}
+.topbar-content {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 1.5rem; flex-wrap: wrap;
+}
+.topbar span { display: inline-flex; align-items: center; gap: 6px; }
+
+.header {
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(12px);
+    position: sticky; top: 0; z-index: 1000;
+    box-shadow: 0 1px 0 var(--border), 0 4px 20px rgba(0,0,0,0.04);
+}
+.nav-container {
+    display: flex; justify-content: space-between; align-items: center;
+    min-height: 84px;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand img { width: 58px; height: 58px; object-fit: contain; }
+.brand-text h1 {
+    font-size: 1.05rem; color: var(--navy); font-weight: 800;
+    line-height: 1.25; letter-spacing: -0.01em;
+}
+.brand-text span {
+    color: var(--gold); font-weight: 700; letter-spacing: 0.12em;
+    font-size: 0.7rem; text-transform: uppercase;
+}
+.navigation { display: flex; align-items: center; gap: 6px; }
+.navigation a {
+    color: var(--navy); font-size: 0.8125rem; font-weight: 600;
+    padding: 8px 12px; border-radius: 6px;
+    transition: color var(--transition), background var(--transition);
+}
+.navigation a:hover, .navigation a.active { color: var(--gold); }
+.navigation a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.nav-admission, .admin-link {
+    padding: 10px 16px; border-radius: 7px; font-weight: 700;
+    font-size: 0.8125rem;
+    transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.nav-admission { background: var(--gold); color: var(--dark); margin-left: 8px; }
+.nav-admission:hover { background: var(--gold-light); transform: translateY(-1px); }
+.admin-link { background: var(--navy); color: white; }
+.admin-link:hover { background: var(--blue); }
+.menu-toggle {
+    display: none; background: var(--navy); color: white;
+    font-size: 1.35rem; width: 44px; height: 44px; border-radius: 8px;
+    align-items: center; justify-content: center;
+}
+
+.hero {
+    min-height: 620px; display: flex; align-items: center; position: relative;
+    background:
+        linear-gradient(105deg, rgba(3,18,36,0.94) 0%, rgba(5,32,58,0.82) 45%, rgba(5,32,58,0.45) 100%),
+        url("assets/images/campus.jpg") center/cover no-repeat,
+        var(--navy);
+    color: white;
+}
+.hero-content { position: relative; z-index: 1; padding: 90px 0 100px; }
+.hero-label, .section-tag {
+    display: inline-block; color: var(--gold); font-weight: 700;
+    font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.hero h2 {
+    font-size: clamp(2.4rem, 5.5vw, 3.75rem); line-height: 1.12;
+    margin: 18px 0 22px; font-weight: 900; letter-spacing: -0.03em;
+}
+.hero h2 span { color: var(--gold-light); }
+.hero-lead {
+    max-width: 540px; color: #d6e2ef; font-size: 1.1rem; line-height: 1.7;
+}
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+.btn {
+    display: inline-flex; justify-content: center; align-items: center; gap: 8px;
+    padding: 14px 24px; border-radius: 8px; font-size: 0.875rem; font-weight: 700;
+    transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; box-shadow: none; }
+.btn-gold { background: var(--gold); color: var(--dark); }
+.btn-gold:hover:not(:disabled) { background: var(--gold-light); }
+.btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.85); background: transparent; color: white;
+}
+.btn-outline:hover { background: rgba(255,255,255,0.1); }
+.btn-primary { background: var(--navy); color: white; }
+.btn-primary:hover:not(:disabled) { background: var(--blue); }
+.btn-danger { background: #b83232; color: white; margin-top: 24px; }
+.btn-danger:hover { background: #9a2828; }
+.btn-secondary {
+    background: var(--light); color: var(--navy); border: 1px solid var(--border);
+}
+.btn-secondary:hover { background: #e8edf4; }
+.hero-motto {
+    margin-top: 72px; display: flex; align-items: center; gap: 14px;
+    color: rgba(255,255,255,0.9); font-weight: 700; letter-spacing: 0.18em;
+    font-size: 0.75rem; text-transform: uppercase;
+}
+.hero-motto::before {
+    content: ""; width: 42px; height: 3px; background: var(--gold); border-radius: 2px;
+}
+
+.statistics { background: var(--navy); color: white; padding: 36px 0; }
+.stats-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; gap: 8px;
+}
+.stat-item { padding: 8px 12px; border-right: 1px solid rgba(255,255,255,0.12); }
+.stat-item:last-child { border-right: none; }
+.stat-item h3 {
+    color: var(--gold); font-size: 1.85rem; font-weight: 800; letter-spacing: -0.02em;
+}
+.stat-item p { color: #c5d4e4; font-size: 0.8125rem; margin-top: 4px; font-weight: 500; }
+
+.section { padding: 96px 0; }
+.section-heading { text-align: center; max-width: 640px; margin: 0 auto 52px; }
+.section-heading h2, .about-content h2 {
+    color: var(--navy); font-size: clamp(1.7rem, 3.5vw, 2.25rem);
+    line-height: 1.25; margin: 12px 0 14px; font-weight: 800; letter-spacing: -0.02em;
+}
+.section-heading p { color: var(--muted); font-size: 1rem; }
+
+.about-grid {
+    display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 64px;
+}
+.about-image { position: relative; }
+.about-image > img {
+    height: 460px; width: 100%; object-fit: cover; border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+.experience-box {
+    position: absolute; bottom: -18px; right: -12px;
+    background: var(--gold); color: var(--navy); padding: 18px 26px;
+    border-radius: 10px; box-shadow: var(--shadow-sm); text-align: center;
+}
+.experience-box strong { display: block; font-size: 1.75rem; font-weight: 800; line-height: 1.1; }
+.experience-box span { font-size: 0.75rem; font-weight: 700; }
+.about-content p { color: var(--muted); margin: 14px 0; font-size: 0.95rem; }
+.about-values {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; margin: 28px 0 32px;
+}
+.about-values div {
+    font-size: 0.875rem; font-weight: 600; color: var(--text);
+    display: flex; align-items: center; gap: 8px;
+}
+.about-values span { color: #0d9b5c; font-weight: 800; }
+
+.values-section { background: var(--light); padding: 72px 0; }
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.value-card {
+    background: white; padding: 36px 28px; text-align: center;
+    border-radius: var(--radius); box-shadow: var(--shadow-sm);
+    border-bottom: 3px solid transparent;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+.value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.value-card.featured { border-bottom-color: var(--gold); }
+.value-icon { color: var(--gold); font-size: 1.85rem; margin-bottom: 8px; }
+.value-card h3 { color: var(--navy); margin: 10px 0 12px; font-size: 1.15rem; font-weight: 750; }
+.value-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+
+.academic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.academic-card {
+    background: var(--light); padding: 36px 28px; border-radius: var(--radius);
+    border-bottom: 3px solid transparent;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+.academic-card:hover {
+    transform: translateY(-6px); border-color: var(--gold);
+    box-shadow: var(--shadow); background: white;
+}
+.academic-icon { font-size: 2rem; line-height: 1; }
+.academic-card h3 { color: var(--navy); margin: 16px 0 10px; font-size: 1.15rem; font-weight: 750; }
+.academic-card p { font-size: 0.9rem; color: var(--muted); }
+
+.news-section { background: var(--light); }
+.heading-row {
+    max-width: 100%; display: flex; justify-content: space-between;
+    align-items: flex-end; text-align: left; gap: 20px;
+}
+.heading-row .section-heading { margin: 0; text-align: left; }
+.news-indicator {
+    background: #fff4d4; color: #8a6a12; font-size: 0.7rem;
+    padding: 8px 14px; border-radius: 999px; font-weight: 700;
+    letter-spacing: 0.06em; white-space: nowrap;
+}
+.news-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px;
+}
+.news-card {
+    background: white; border-radius: var(--radius); overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+.news-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.news-card img { width: 100%; height: 200px; object-fit: cover; }
+.news-body { padding: 22px 24px 26px; }
+.news-date {
+    color: #a67c18; font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+}
+.news-body h3 {
+    color: var(--navy); font-size: 1.05rem; margin: 10px 0 8px;
+    font-weight: 700; line-height: 1.35;
+}
+.news-body p { color: var(--muted); font-size: 0.875rem; }
+
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.gallery-item {
+    height: 230px; position: relative; overflow: hidden;
+    border-radius: 9px; cursor: pointer; background: var(--navy);
+}
+.gallery-item img {
+    width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;
+}
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-item span {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 36px 16px 14px; color: white; font-weight: 700; font-size: 0.875rem;
+    background: linear-gradient(transparent, rgba(0,0,0,0.75));
+}
+
+.admission-section {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+    color: white; padding: 80px 0;
+}
+.admission-content {
+    display: flex; justify-content: space-between; align-items: center; gap: 40px;
+}
+.admission-content h2 {
+    font-size: clamp(1.75rem, 3vw, 2.25rem); line-height: 1.25;
+    margin: 12px 0 14px; font-weight: 800; letter-spacing: -0.02em;
+}
+.admission-content p { color: #c9d7e8; max-width: 520px; font-size: 1rem; }
+
+.downloads-section { background: var(--light); }
+.downloads-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.download-card {
+    background: white; padding: 24px 26px; display: flex; align-items: center;
+    gap: 18px; border-radius: var(--radius); box-shadow: var(--shadow-sm);
+    transition: box-shadow var(--transition);
+}
+.download-card:hover { box-shadow: var(--shadow); }
+.download-icon { font-size: 1.75rem; flex-shrink: 0; }
+.download-card h3 { color: var(--navy); font-size: 1rem; font-weight: 700; }
+.download-card p { color: var(--muted); font-size: 0.8125rem; margin-top: 2px; }
+.download-link {
+    margin-left: auto; color: #9a7214; font-size: 0.8125rem; font-weight: 700;
+    white-space: nowrap; padding: 8px 12px; border-radius: 6px;
+    transition: background var(--transition), color var(--transition);
+}
+.download-link:hover { background: #fff4d4; color: #7a5a10; }
+
+.contact-grid {
+    display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start;
+}
+.contact-info { display: flex; flex-direction: column; gap: 28px; }
+.contact-item { display: flex; align-items: flex-start; gap: 16px; }
+.contact-item > span {
+    width: 48px; height: 48px; background: #fff6df; display: grid;
+    place-items: center; border-radius: 50%; font-size: 1.15rem; flex-shrink: 0;
+}
+.contact-item h3 { color: var(--navy); font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+.contact-item p { color: var(--muted); font-size: 0.9rem; }
+.contact-form {
+    background: var(--light); padding: 32px; border-radius: var(--radius);
+}
+.contact-form h3 {
+    color: var(--navy); margin-bottom: 20px; font-size: 1.15rem; font-weight: 750;
+}
+input, textarea, select {
+    width: 100%; padding: 13px 16px; border: 1.5px solid var(--border);
+    border-radius: 8px; margin-bottom: 14px; outline: none; background: white;
+    color: var(--text);
+    transition: border-color var(--transition), box-shadow var(--transition);
+}
+input:focus, textarea:focus, select:focus {
+    border-color: var(--gold); box-shadow: 0 0 0 3px rgba(217, 165, 43, 0.15);
+}
+textarea { resize: vertical; min-height: 120px; }
+.form-note { font-size: 0.8rem; color: var(--muted); margin-top: 8px; }
+
+.footer { background: var(--dark); color: white; padding: 64px 0 0; }
+.footer-grid {
+    display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px;
+}
+.footer-brand img { width: 68px; height: 68px; object-fit: contain; margin-bottom: 14px; }
+.footer h3 {
+    color: var(--gold); font-size: 0.9rem; margin-bottom: 16px;
+    font-weight: 700; letter-spacing: 0.02em;
+}
+.footer p, .footer a {
+    display: block; color: #b0c0d2; font-size: 0.875rem; margin: 9px 0;
+    transition: color var(--transition);
+}
+.footer a:hover { color: var(--gold); }
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08); padding: 20px 0;
+    display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.footer-bottom p { color: #8fa0b5; font-size: 0.8rem; margin: 0; }
+
+.modal {
+    display: none; position: fixed; inset: 0; z-index: 2000;
+    background: rgba(2, 12, 26, 0.82); justify-content: center; align-items: center;
+    padding: 20px; backdrop-filter: blur(4px);
+}
+.modal.show { display: flex; }
+.modal-content {
+    background: white; width: min(480px, 100%); max-height: 90vh; overflow-y: auto;
+    padding: 36px 32px; border-radius: 12px; position: relative;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.25);
+}
+.modal-content h2 {
+    color: var(--navy); margin: 8px 0 8px; font-size: 1.4rem; font-weight: 800;
+}
+.modal-content > p { color: var(--muted); font-size: 0.9rem; margin-bottom: 22px; }
+.modal-close {
+    position: absolute; right: 16px; top: 12px; color: var(--muted);
+    font-size: 1.75rem; line-height: 1; width: 40px; height: 40px;
+    display: grid; place-items: center; border-radius: 8px;
+    transition: background var(--transition), color var(--transition);
+}
+.modal-close:hover { background: var(--light); color: var(--navy); }
+.admin-modal { width: min(720px, 100%); }
+.admin-modal h3 {
+    color: var(--navy); margin: 28px 0 12px; font-size: 1.05rem; font-weight: 750;
+}
+.admin-warning {
+    background: #fff6df; color: #7a5a10; padding: 14px 16px; border-radius: 8px;
+    font-size: 0.875rem; border-left: 4px solid var(--gold);
+}
+.admin-stats {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0;
+}
+.admin-stats div {
+    background: var(--light); padding: 22px; text-align: center; border-radius: 10px;
+}
+.admin-stats strong { display: block; font-size: 1.75rem; color: var(--navy); font-weight: 800; }
+.admin-stats span { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+.admin-entry {
+    border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px;
+    margin-bottom: 10px; font-size: 0.875rem;
+}
+.admin-entry strong { color: var(--navy); display: block; margin-bottom: 4px; }
+.admin-entry p { color: var(--muted); margin: 3px 0; }
+.admin-empty { color: var(--muted); font-size: 0.9rem; }
+.admin-toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    justify-content: space-between; margin-bottom: 8px;
+}
+.admin-user-badge {
+    font-size: 0.8rem; color: var(--muted); background: var(--light);
+    padding: 6px 12px; border-radius: 999px;
+}
+.login-error {
+    color: #b83232; font-size: 0.875rem; margin-bottom: 12px; display: none;
+}
+.login-error.show { display: block; }
+
+.lightbox {
+    display: none; position: fixed; inset: 0; z-index: 3000;
+    background: rgba(0,0,0,0.94); align-items: center; justify-content: center; padding: 24px;
+}
+.lightbox.show { display: flex; }
+.lightbox img { max-height: 85vh; max-width: 92%; object-fit: contain; border-radius: 6px; }
+.lightbox button {
+    position: absolute; right: 28px; top: 20px; color: white; font-size: 2.5rem;
+    line-height: 1; width: 48px; height: 48px; display: grid; place-items: center;
+    border-radius: 8px; transition: background 0.2s;
+}
+.lightbox button:hover { background: rgba(255,255,255,0.12); }
+
+.toast {
+    position: fixed; bottom: 28px; right: 28px; z-index: 4000;
+    background: var(--navy); color: white; padding: 14px 22px; border-radius: 10px;
+    box-shadow: var(--shadow); opacity: 0; pointer-events: none;
+    transform: translateY(16px); transition: opacity 0.3s, transform 0.3s;
+    font-size: 0.875rem; font-weight: 500; max-width: calc(100% - 40px);
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 1050px) {
+    .navigation a { padding: 8px 8px; font-size: 0.78rem; }
+    .brand-text h1 { font-size: 0.95rem; }
+}
+@media (max-width: 900px) {
+    .topbar-content { justify-content: center; text-align: center; }
+    .topbar-content span:nth-child(2) { display: none; }
+    .menu-toggle { display: grid; }
+    .nav-container { min-height: 72px; }
+    .navigation {
+        display: none; position: absolute; top: 72px; left: 0; width: 100%;
+        background: white; padding: 16px 4% 24px; box-shadow: var(--shadow);
+        flex-direction: column; align-items: stretch; gap: 2px;
+        border-top: 1px solid var(--border);
+    }
+    .navigation.open { display: flex; }
+    .navigation a {
+        padding: 14px 12px; border-bottom: 1px solid var(--border); font-size: 0.9rem;
+    }
+    .navigation .nav-admission, .navigation .admin-link {
+        margin: 12px 0 0; text-align: center; justify-content: center;
+    }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-image > img { height: 340px; }
+    .experience-box { right: 12px; bottom: -14px; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+    .stat-item:nth-child(2) { border-right: none; }
+    .stat-item:nth-child(1), .stat-item:nth-child(2) {
+        border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 20px;
+    }
+    .values-grid, .academic-grid, .news-grid { grid-template-columns: 1fr; }
+    .heading-row, .admission-content { flex-direction: column; align-items: flex-start; }
+    .downloads-grid { grid-template-columns: 1fr; }
+    .download-card { flex-wrap: wrap; }
+    .download-link {
+        margin-left: 0; width: 100%; text-align: center; margin-top: 8px;
+        background: #fff8e8; padding: 10px;
+    }
+}
+@media (max-width: 480px) {
+    .section { padding: 64px 0; }
+    .hero { min-height: 520px; }
+    .hero-content { padding: 70px 0 80px; }
+    .hero-lead { font-size: 1rem; }
+    .hero-motto { margin-top: 48px; font-size: 0.65rem; letter-spacing: 0.12em; }
+    .about-values { grid-template-columns: 1fr; }
+    .gallery-item { height: 160px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .modal-content { padding: 28px 20px; }
+    .brand img { width: 48px; height: 48px; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="topbar">
+    <div class="container topbar-content">
+        <span>📍 Songhor, Nandi County, Kenya</span>
+        <span>St. John Tachasis Senior School</span>
+        <span>P.O. Box 84, Songhor</span>
+    </div>
+</div>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="#home" class="brand">
+            <img src="assets/images/logo.png" alt="St. John Tachasis Senior School logo" width="58" height="58">
+            <div class="brand-text">
+                <h1>ST. JOHN TACHASIS</h1>
+                <span>Senior School</span>
+            </div>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navigation">☰</button>
+        <nav class="navigation" id="navigation" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#academics">Academics</a>
+            <a href="#news">News</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#contact">Contact</a>
+            <button type="button" class="nav-admission" id="admissionNav">Apply Now</button>
+            <button type="button" class="admin-link" id="adminOpen">Admin</button>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home" aria-label="Welcome">
+    <div class="container hero-content">
+        <span class="hero-label">Welcome to St. John Tachasis</span>
+        <h2>Shaping Futures.<br><span>Building Excellence.</span></h2>
+        <p class="hero-lead">Empowering learners with knowledge, discipline, skills and values for a brighter tomorrow.</p>
+        <div class="hero-buttons">
+            <a href="#about" class="btn btn-gold">Discover Our School</a>
+            <button type="button" class="btn btn-outline" id="heroAdmission">Admission Enquiry</button>
+        </div>
+        <div class="hero-motto">Hard Work for Excellence</div>
+    </div>
+</section>
+
+<section class="statistics" aria-label="School statistics">
+    <div class="container stats-grid">
+        <div class="stat-item"><h3>2003</h3><p>Year Established</p></div>
+        <div class="stat-item"><h3>1,357+</h3><p>Learners</p></div>
+        <div class="stat-item"><h3>48+</h3><p>Teaching Staff</p></div>
+        <div class="stat-item"><h3>3.1</h3><p>Acres of Campus</p></div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="assets/images/campus.jpg" alt="St. John Tachasis Senior School campus" width="560" height="460" loading="lazy">
+            <div class="experience-box"><strong>2003</strong><span>Building Excellence</span></div>
+        </div>
+        <div class="about-content">
+            <span class="section-tag">Who We Are</span>
+            <h2>A Centre of Learning,<br>Growth and Excellence</h2>
+            <p>St. John Tachasis Senior School is a mixed day secondary school located in Songhor, Nandi County. Established in 2003 through community initiative, the school is committed to nurturing responsible, innovative and academically empowered learners.</p>
+            <p>We provide a supportive learning environment that promotes academic achievement, discipline, creativity, leadership and holistic development.</p>
+            <div class="about-values">
+                <div><span>✓</span> Quality Education</div>
+                <div><span>✓</span> Discipline &amp; Integrity</div>
+                <div><span>✓</span> Innovation &amp; Creativity</div>
+                <div><span>✓</span> Holistic Development</div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+    </div>
+</section>
+
+<section class="values-section" aria-label="Vision, mission and motto">
+    <div class="container values-grid">
+        <div class="value-card">
+            <div class="value-icon" aria-hidden="true">◎</div>
+            <h3>Our Vision</h3>
+            <p>To be a centre of excellence in nurturing knowledgeable, skilled and responsible citizens.</p>
+        </div>
+        <div class="value-card featured">
+            <div class="value-icon" aria-hidden="true">✦</div>
+            <h3>Our Mission</h3>
+            <p>To provide quality education through effective teaching, innovation, discipline and holistic learner development.</p>
+        </div>
+        <div class="value-card">
+            <div class="value-icon" aria-hidden="true">◆</div>
+            <h3>Our Motto</h3>
+            <p>Hard Work for Excellence. We believe in commitment, determination and consistent effort.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="academics">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-tag">Learning at Tachasis</span>
+            <h2>Academic Excellence</h2>
+            <p>Developing knowledge, competencies and skills through a comprehensive learning experience.</p>
+        </div>
+        <div class="academic-grid">
+            <div class="academic-card">
+                <div class="academic-icon" aria-hidden="true">🔬</div>
+                <h3>STEM</h3>
+                <p>Science, Technology, Engineering and Mathematics pathways that promote innovation and problem-solving.</p>
+            </div>
+            <div class="academic-card">
+                <div class="academic-icon" aria-hidden="true">🌍</div>
+                <h3>Social Sciences</h3>
+                <p>Developing critical thinking, communication, citizenship and social responsibility.</p>
+            </div>
+            <div class="academic-card">
+                <div class="academic-icon" aria-hidden="true">🎨</div>
+                <h3>Arts and Sports</h3>
+                <p>Nurturing creativity, talents, physical fitness and co-curricular excellence.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section news-section" id="news">
+    <div class="container">
+        <div class="heading-row">
+            <div class="section-heading">
+                <span class="section-tag">School Updates</span>
+                <h2>Latest News &amp; Announcements</h2>
+            </div>
+            <span class="news-indicator">School News</span>
+        </div>
+        <div class="news-grid" id="newsGrid">
+            <article class="news-card">
+                <img src="assets/images/students.jpg" alt="School learners" width="400" height="200" loading="lazy">
+                <div class="news-body">
+                    <span class="news-date">School Update</span>
+                    <h3>Welcome to St. John Tachasis Senior School</h3>
+                    <p>Stay connected with our school activities, announcements and important updates.</p>
+                </div>
+            </article>
+            <article class="news-card">
+                <img src="assets/images/library.jpg" alt="Learning environment" width="400" height="200" loading="lazy">
+                <div class="news-body">
+                    <span class="news-date">Academics</span>
+                    <h3>Promoting a Culture of Academic Excellence</h3>
+                    <p>We remain committed to quality teaching, effective learning and learner achievement.</p>
+                </div>
+            </article>
+            <article class="news-card">
+                <img src="assets/images/science-lab.jpg" alt="Science and innovation" width="400" height="200" loading="lazy">
+                <div class="news-body">
+                    <span class="news-date">Innovation</span>
+                    <h3>Learning Through Innovation and Creativity</h3>
+                    <p>Encouraging learners to explore their potential through practical learning.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="gallery">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-tag">Our School Life</span>
+            <h2>Moments at Tachasis</h2>
+            <p>A glimpse into learning, leadership and school life.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/images/campus.jpg" alt="School campus" loading="lazy">
+                <span>Our Campus</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/students.jpg" alt="Our learners" loading="lazy">
+                <span>Our Learners</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/library.jpg" alt="Learning spaces" loading="lazy">
+                <span>Learning</span>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/science-lab.jpg" alt="Innovation and science" loading="lazy">
+                <span>Innovation</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="admission-section" id="admissions">
+    <div class="container admission-content">
+        <div>
+            <span class="section-tag" style="color: var(--gold-light);">Join Our Community</span>
+            <h2>Your Future Begins at<br>St. John Tachasis</h2>
+            <p>Become part of a community committed to academic excellence, discipline and personal growth.</p>
+        </div>
+        <button type="button" class="btn btn-gold" id="admissionCTA">Start Admission Enquiry →</button>
+    </div>
+</section>
+
+<section class="section downloads-section" id="downloads">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-tag">Resources</span>
+            <h2>Downloads Centre</h2>
+            <p>Access important school documents and resources.</p>
+        </div>
+        <div class="downloads-grid">
+            <div class="download-card">
+                <div class="download-icon" aria-hidden="true">📄</div>
+                <div>
+                    <h3>School Profile</h3>
+                    <p>Learn more about our institution.</p>
+                </div>
+                <a href="assets/documents/school-profile.pdf" class="download-link" download>Download ↓</a>
+            </div>
+            <div class="download-card">
+                <div class="download-icon" aria-hidden="true">📋</div>
+                <div>
+                    <h3>Admission Form</h3>
+                    <p>Access the school admission form.</p>
+                </div>
+                <a href="assets/documents/admission-form.pdf" class="download-link" download>Download ↓</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="container">
+        <div class="section-heading">
+            <span class="section-tag">Contact Us</span>
+            <h2>We Would Love to Hear From You</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span aria-hidden="true">📍</span>
+                    <div><h3>Our Location</h3><p>Tinderet, Nandi County, Kenya</p></div>
+                </div>
+                <div class="contact-item">
+                    <span aria-hidden="true">✉</span>
+                    <div><h3>Postal Address</h3><p>P.O. Box 84, Songhor</p></div>
+                </div>
+                <div class="contact-item">
+                    <span aria-hidden="true">🎓</span>
+                    <div><h3>School</h3><p>St. John Tachasis Senior School</p></div>
+                </div>
+            </div>
+
+            <!-- CONTACT → FORMSPREE -->
+            <form class="contact-form" id="contactForm"
+                  action="https://formspree.io/f/xrpqnabz"
+                  method="POST">
+                <h3>Send an Enquiry</h3>
+                <input type="hidden" name="_subject" value="Website Contact – St. John Tachasis">
+                <label class="visually-hidden" for="contactName">Your name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your Name" required autocomplete="name">
+                <label class="visually-hidden" for="contactEmail">Email address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="Email Address" required autocomplete="email">
+                <label class="visually-hidden" for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Subject" required>
+                <label class="visually-hidden" for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary" id="contactSubmit">Send Message</button>
+                <p class="form-note">Messages are delivered to the school email via Formspree.</p>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <img src="assets/images/logo.png" alt="" width="68" height="68">
+            <h3>ST. JOHN TACHASIS<br>SENIOR SCHOOL</h3>
+            <p>Hard Work for Excellence.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#about">About Us</a>
+            <a href="#academics">Academics</a>
+            <a href="#news">News &amp; Events</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+        <div>
+            <h3>Resources</h3>
+            <a href="#downloads">Downloads</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+        <div>
+            <h3>Location</h3>
+            <p>Songhor, Nandi County</p>
+            <p>P.O. Box 84, Songhor</p>
+            <p>Kenya</p>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>&copy; <span id="year"></span> St. John Tachasis Senior School. All Rights Reserved.</p>
+        <p>Hard Work for Excellence</p>
+    </div>
+</footer>
+
+<!-- Admission Modal (Formspree) -->
+<div class="modal" id="admissionModal" role="dialog" aria-labelledby="admissionTitle" aria-modal="true">
+    <div class="modal-content">
+        <button type="button" class="modal-close" data-close="admissionModal" aria-label="Close">×</button>
+        <span class="section-tag">Admissions</span>
+        <h2 id="admissionTitle">Admission Enquiry</h2>
+        <p>Complete the form below. Your enquiry will be emailed to the school.</p>
+        <form id="admissionForm"
+              action="https://formspree.io/f/xqpqrdep"
+              method="POST">
+            <input type="hidden" name="_subject" value="Admission Enquiry – St. John Tachasis">
+            <label class="visually-hidden" for="studentName">Student's full name</label>
+            <input type="text" id="studentName" name="student_name" placeholder="Student's Full Name" required autocomplete="name">
+            <label class="visually-hidden" for="parentName">Parent / Guardian name</label>
+            <input type="text" id="parentName" name="parent_name" placeholder="Parent / Guardian Name" required>
+            <label class="visually-hidden" for="parentPhone">Phone number</label>
+            <input type="tel" id="parentPhone" name="phone" placeholder="Parent / Guardian Phone" required autocomplete="tel">
+            <label class="visually-hidden" for="parentEmail">Email (optional)</label>
+            <input type="email" id="parentEmail" name="email" placeholder="Email (optional)" autocomplete="email">
+            <label class="visually-hidden" for="admissionClass">Class / Grade</label>
+            <select id="admissionClass" name="grade" required>
+                <option value="">Select Class / Grade</option>
+                <option>Grade 10</option>
+                <option>Grade 11</option>
+                <option>Grade 12</option>
+                <option>Other</option>
+            </select>
+            <label class="visually-hidden" for="admissionMessage">Additional information</label>
+            <textarea id="admissionMessage" name="message" placeholder="Additional Information (optional)"></textarea>
+            <button type="submit" class="btn btn-primary" id="admissionSubmit">Submit Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<!-- Admin Login Modal -->
+<div class="modal" id="loginModal" role="dialog" aria-labelledby="loginTitle" aria-modal="true">
+    <div class="modal-content">
+        <button type="button" class="modal-close" data-close="loginModal" aria-label="Close">×</button>
+        <span class="section-tag">Restricted Access</span>
+        <h2 id="loginTitle">Admin Login</h2>
+        <p>Only authorised staff may access the dashboard.</p>
+        <p class="login-error" id="loginError">Invalid username or password.</p>
+        <form id="loginForm">
+            <label class="visually-hidden" for="adminUsername">Username</label>
+            <input type="text" id="adminUsername" placeholder="Username" required autocomplete="username">
+            <label class="visually-hidden" for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" placeholder="Password" required autocomplete="current-password">
+            <button type="submit" class="btn btn-primary">Sign In</button>
+        </form>
+    </div>
+</div>
+
+<!-- Admin Dashboard (after login only) -->
+<div class="modal" id="adminModal" role="dialog" aria-labelledby="adminTitle" aria-modal="true">
+    <div class="modal-content admin-modal">
+        <button type="button" class="modal-close" data-close="adminModal" aria-label="Close">×</button>
+        <div class="admin-toolbar">
+            <div>
+                <span class="section-tag">School Management</span>
+                <h2 id="adminTitle">Admin Dashboard</h2>
+            </div>
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                <span class="admin-user-badge" id="adminUserBadge">Signed in</span>
+                <button type="button" class="btn btn-secondary" id="adminLogout" style="padding:8px 14px;font-size:0.8rem;">Log out</button>
+            </div>
+        </div>
+        <p class="admin-warning">
+            <strong>Note:</strong> News published here is stored in this browser only (not shared site-wide). Contact &amp; admission forms go to your email via Formspree — manage them in your Formspree dashboard. Client-side login is basic protection, not bank-level security.
+        </p>
+        <div class="admin-stats">
+            <div>
+                <strong id="adminNewsCount">0</strong>
+                <span>News Posts (this browser)</span>
+            </div>
+            <div>
+                <strong>—</strong>
+                <span>Enquiries → Formspree / Email</span>
+            </div>
+        </div>
+        <h3>Publish an Announcement</h3>
+        <form id="newsForm">
+            <input type="text" id="newsTitle" placeholder="Announcement Title" required>
+            <textarea id="newsDescription" placeholder="Announcement Details" required></textarea>
+            <button type="submit" class="btn btn-primary">Publish Announcement</button>
+        </form>
+        <h3>Recent Announcements</h3>
+        <div id="adminNewsList"></div>
+        <button type="button" class="btn btn-danger" id="clearDemoData">Clear Local News Data</button>
+    </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image preview">
+    <button type="button" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="">
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    /* ========== CONFIG – CHANGE THESE ========== */
+    const ADMIN_USER = "admin";
+    const ADMIN_PASS = "Tachasis2026!";   // ← change before going live
+    const SESSION_KEY = "tachasisAdminSession";
+    /* =========================================== */
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    function getStoredData(key) {
+        try {
+            const data = JSON.parse(localStorage.getItem(key) || "[]");
+            return Array.isArray(data) ? data : [];
+        } catch (e) { return []; }
+    }
+    function saveData(key, data) {
+        try {
+            localStorage.setItem(key, JSON.stringify(data));
+            return true;
+        } catch (e) {
+            showToast("Unable to save data in this browser.");
+            return false;
+        }
+    }
+
+    const toast = document.getElementById("toast");
+    let toastTimer;
+    function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 4000);
+    }
+
+    function isAdminLoggedIn() {
+        return sessionStorage.getItem(SESSION_KEY) === "1";
+    }
+    function setAdminSession(on) {
+        if (on) sessionStorage.setItem(SESSION_KEY, "1");
+        else sessionStorage.removeItem(SESSION_KEY);
+    }
+
+    // Mobile nav
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("navigation");
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navigation.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+    navigation.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("open");
+            menuToggle.textContent = "☰";
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+    // Active nav
+    const navLinks = document.querySelectorAll('.navigation a[href^="#"]');
+    const sections = document.querySelectorAll("main section[id]");
+    const observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                navLinks.forEach(function (link) {
+                    link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+                });
+            }
+        });
+    }, { rootMargin: "-20% 0px -65% 0px" });
+    sections.forEach(function (s) { observer.observe(s); });
+
+    // Modals
+    function openModal(id) {
+        document.getElementById(id).classList.add("show");
+        document.body.style.overflow = "hidden";
+    }
+    function closeModal(id) {
+        document.getElementById(id).classList.remove("show");
+        if (!document.querySelector(".modal.show")) document.body.style.overflow = "";
+    }
+    document.querySelectorAll("[data-close]").forEach(function (btn) {
+        btn.addEventListener("click", function () { closeModal(btn.dataset.close); });
+    });
+    document.querySelectorAll(".modal").forEach(function (modal) {
+        modal.addEventListener("click", function (e) {
+            if (e.target === modal) closeModal(modal.id);
+        });
+    });
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+            document.querySelectorAll(".modal.show").forEach(function (m) { closeModal(m.id); });
+            closeLightbox();
+        }
+    });
+
+    // Admission openers
+    ["admissionNav", "heroAdmission", "admissionCTA"].forEach(function (id) {
+        document.getElementById(id).addEventListener("click", function () {
+            openModal("admissionModal");
+        });
+    });
+
+    // Admin button → login or dashboard
+    document.getElementById("adminOpen").addEventListener("click", function () {
+        if (isAdminLoggedIn()) {
+            updateAdminDashboard();
+            openModal("adminModal");
+        } else {
+            document.getElementById("loginError").classList.remove("show");
+            document.getElementById("loginForm").reset();
+            openModal("loginModal");
+        }
+    });
+
+    // Login
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const user = document.getElementById("adminUsername").value.trim();
+        const pass = document.getElementById("adminPassword").value;
+        const err = document.getElementById("loginError");
+        if (user === ADMIN_USER && pass === ADMIN_PASS) {
+            setAdminSession(true);
+            err.classList.remove("show");
+            closeModal("loginModal");
+            updateAdminDashboard();
+            openModal("adminModal");
+            showToast("Welcome, admin. You are signed in.");
+        } else {
+            err.classList.add("show");
+        }
+    });
+
+    // Logout
+    document.getElementById("adminLogout").addEventListener("click", function () {
+        setAdminSession(false);
+        closeModal("adminModal");
+        showToast("You have been logged out.");
+    });
+
+    // Formspree AJAX submit (contact)
+    async function submitFormspree(form, submitBtn) {
+        const action = form.getAttribute("action");
+        if (!action || action.includes("YOUR_")) {
+            showToast("Formspree is not configured yet. Replace YOUR_…_FORM_ID in the HTML.");
+            return;
+        }
+        const original = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending…";
+        try {
+            const res = await fetch(action, {
+                method: "POST",
+                body: new FormData(form),
+                headers: { Accept: "application/json" }
+            });
+            if (res.ok) {
+                form.reset();
+                showToast("Thank you! Your message was sent successfully.");
+                if (form.id === "admissionForm") closeModal("admissionModal");
+            } else {
+                const data = await res.json().catch(function () { return {}; });
+                showToast(data.error || "Something went wrong. Please try again or call the school.");
+            }
+        } catch (err) {
+            showToast("Network error. Check your connection and try again.");
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = original;
+        }
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        submitFormspree(this, document.getElementById("contactSubmit"));
+    });
+    document.getElementById("admissionForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        submitFormspree(this, document.getElementById("admissionSubmit"));
+    });
+
+    // News (admin only – gated by session when opening modal)
+    document.getElementById("newsForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!isAdminLoggedIn()) {
+            showToast("Please log in as admin first.");
+            closeModal("adminModal");
+            openModal("loginModal");
+            return;
+        }
+        const news = {
+            id: Date.now(),
+            title: document.getElementById("newsTitle").value.trim(),
+            description: document.getElementById("newsDescription").value.trim(),
+            date: new Date().toLocaleDateString()
+        };
+        const announcements = getStoredData("tachasisNews");
+        announcements.unshift(news);
+        if (saveData("tachasisNews", announcements)) {
+            this.reset();
+            displayNews();
+            updateAdminDashboard();
+            showToast("Announcement published on this browser.");
+        }
+    });
+
+    function displayNews() {
+        const newsGrid = document.getElementById("newsGrid");
+        getStoredData("tachasisNews").forEach(function (news) {
+            if (document.getElementById("news-" + news.id)) return;
+            const article = document.createElement("article");
+            article.className = "news-card";
+            article.id = "news-" + news.id;
+            const body = document.createElement("div");
+            body.className = "news-body";
+            const date = document.createElement("span");
+            date.className = "news-date";
+            date.textContent = "School Announcement • " + news.date;
+            const title = document.createElement("h3");
+            title.textContent = news.title;
+            const description = document.createElement("p");
+            description.textContent = news.description;
+            body.append(date, title, description);
+            article.appendChild(body);
+            newsGrid.prepend(article);
+        });
+    }
+
+    function updateAdminDashboard() {
+        const news = getStoredData("tachasisNews");
+        document.getElementById("adminNewsCount").textContent = news.length;
+        document.getElementById("adminUserBadge").textContent = "Signed in as " + ADMIN_USER;
+        const newsList = document.getElementById("adminNewsList");
+        newsList.replaceChildren();
+        if (news.length === 0) {
+            const empty = document.createElement("p");
+            empty.className = "admin-empty";
+            empty.textContent = "No announcements published yet.";
+            newsList.appendChild(empty);
+        } else {
+            news.forEach(function (item) {
+                const entry = document.createElement("div");
+                entry.className = "admin-entry";
+                const title = document.createElement("strong");
+                title.textContent = item.title;
+                const date = document.createElement("p");
+                date.textContent = item.date;
+                const description = document.createElement("p");
+                description.textContent = item.description;
+                entry.append(title, date, description);
+                newsList.appendChild(entry);
+            });
+        }
+    }
+
+    document.getElementById("clearDemoData").addEventListener("click", function () {
+        if (!isAdminLoggedIn()) return;
+        if (!confirm("Delete all local news announcements stored in this browser?")) return;
+        localStorage.removeItem("tachasisNews");
+        document.querySelectorAll('#newsGrid .news-card[id^="news-"]').forEach(function (c) { c.remove(); });
+        updateAdminDashboard();
+        showToast("Local news data cleared.");
+    });
+
+    // Lightbox
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    function closeLightbox() { lightbox.classList.remove("show"); }
+    document.querySelectorAll(".gallery-item img").forEach(function (image) {
+        image.addEventListener("click", function () {
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+            lightbox.classList.add("show");
+        });
+    });
+    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+    });
+
+    displayNews();
+});
+</script>
+</body>
+</html>
